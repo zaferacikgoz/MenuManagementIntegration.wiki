@@ -9,4 +9,4 @@ Ulaşılmak istenen durum: Restoranların lokal uygulamalar yerine, global ürü
 Çözüm: Pilaki isimli uygulamanın vendor portal isimli uygulamadan beslenmesi ve network vb kesintilerden etkilenmemesi sağlanmalıdır. Günlük talep sayıları günden güne değişmekte olup gün başına ortalama 10 000 talep düzeyindedir. Bu taleplerin kesintisiz şekilde pilaki uygulamasına aktarılması için, aws üzerinde kuyruklu bir yapı kurulması hedeflenmiştir.
 
 Proje mimarisi:
-![MMS Integration Archtitecture](https://drive.google.com/file/d/1ndy-69P-43q1NgGlsjicPUpEtE0Fwk4w/view?usp=sharing)
+![MMS Integration Archtitecture](https://github.com/zaferacikgoz/MenuManagementIntegration/blob/main/wiki_images/MMSIntegrationArchitect.jpeg)
