@@ -46,4 +46,6 @@ Issues Addressed by the Project:
    - Evaluate security vulnerabilities and unauthorized access risks during data transfer and implement necessary security measures.
 
 By considering these general requirements and the outlined project architecture, the project aims to successfully navigate the challenges and achieve its objectives.
+
+Project Architecture:
 ![MMS Integration Archtitecture](https://github.com/zaferacikgoz/MenuManagementIntegration/blob/main/wiki_images/MMSIntegrationArchitect.jpeg)
