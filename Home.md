@@ -49,3 +49,5 @@ By considering these general requirements and the outlined project architecture,
 
 Project Architecture:
 ![MMS Integration Archtitecture](https://github.com/zaferacikgoz/MenuManagementIntegration/blob/main/wiki_images/MMSIntegrationArchitect.jpeg)
+
+In the visual representation, the blue-highlighted section represents the Vendor Portal, while the green-highlighted sections symbolize the Pilaki project. The remaining components, including the Proxy API, Queues, and Lambda functions, are hosted on AWS and constitute the elements integral to this project.
