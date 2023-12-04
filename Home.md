@@ -51,3 +51,13 @@ Project Architecture:
 ![MMS Integration Archtitecture](https://github.com/zaferacikgoz/MenuManagementIntegration/blob/main/wiki_images/MMSIntegrationArchitect.jpeg)
 
 In the visual representation, the blue-highlighted section represents the Vendor Portal, while the green-highlighted sections symbolize the Pilaki project. The remaining components, including the Proxy API, Queues, and Lambda functions, are hosted on AWS and constitute the elements integral to this project.
+
+The API Gateway layer not only enables us to make hundreds of thousands of asynchronous API calls but also assists in authorization for security purposes. Additionally, IP authorizations are configured along with the Virtual Private Cloud (VPC) established on AWS.
+
+After the message reaches the API Gateway layer, the relevant messages are sent to the Amazon SQS service. This ensures that message processing becomes asynchronous, and in case of any potential issues, messages can be stored in dead letter queues associated with these SQS services for up to two weeks. Amazon SQS operates on a pub/sub model.
+
+Lambda functions retrieve messages from the respective SQS queues, perform necessary checks, and then conduct the required mapping for the message to be understandable by the Pilaki API. Finally, they transmit the message to the Pilaki API. A Lambda function is a serverless piece of code written in .NET Core. Each Lambda function can process up to 10 messages concurrently from SQS. Lambda functions can be dynamically scaled up or down in parallel based on demand.
+
+With this architecture, a highly fault-tolerant, high-available, and robust message delivery system that can transmit messages concurrently in batches of 10 is implemented.
+
+For monitoring, application metrics can be monitored on CloudWatch. These metrics can be sent as Slack notifications or emails for timely notifications.
